@@ -2,14 +2,12 @@
 
 STOMP over WebSocket APIの設計ドキュメントです。
 
-## トピックリスト
+## トピックリスト（Pub）
 
-### Pub
-
-#### ルーム作成トピック
+### ルーム作成トピック
 
 ```
 /topic/rooms/new
 ```
 
-## Sub
+## トピックリスト（Sub）
