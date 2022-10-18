@@ -69,6 +69,15 @@ POST
 
 ```
 /topic/rooms/{room_id}/users
+
+{
+  users: [
+    {
+      id: string, // UUID
+      name: string,
+    }
+  ]
+}
 ```
 
 #### タイマー購読トピック
@@ -80,5 +89,25 @@ POST
   value: number, // 初期値[s]
   finish_at: date, // 終了予定日時（READY中は当てにならん数値）
   status: number, // ステータスIDが入る（0: READY、1: RUNNING）
+}
+```
+
+#### スライドアクション購読トピック
+
+```
+/topic/rooms/{room_id}/slides/action
+
+{
+  action: number // スライドアクションID（0: NEXT、1: PREVIOUS）
+}
+```
+
+#### ポインター購読トピック
+
+```
+/topic/rooms/{room_id}/pointer
+{
+  user_id: string,
+  ...
 }
 ```
