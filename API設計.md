@@ -151,3 +151,16 @@ POST
   }
 }
 ```
+
+#### 例外購読トピック
+
+ユーザのpub処理に失敗した場合に、本トピックから例外を対象ユーザのみに配信します。
+
+```
+/topic/exception
+
+{
+  code: number,
+  message: string,
+}
+```
