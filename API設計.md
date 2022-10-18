@@ -44,7 +44,7 @@ POST
 #### タイマー再開トピック
 
 ```
-/app/rooms/{room_id}/timer/restart
+/app/rooms/{room_id}/timer/resume
 
 {
   "value": number, // 残り時間を秒単位で指定
