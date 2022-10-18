@@ -1,19 +1,64 @@
 ## 概要
 
-STOMP over WebSocket APIの設計ドキュメントです。
+本ドキュメントではAPIスキーマを定義しています。
 
-## トピックリスト（Pub）
+ただし設計段階のものなので、詳細は[Swagger UI](https://smartpointer.abelab.dev/swagger-ui/index.html)を参照してください。
 
-### ルーム作成
+## REST API
+
+#### ヘルスチェックAPI
 
 ```
-/topic/rooms/new
+/api/health
+GET
 ```
 
-## トピックリスト（Sub）
+#### ルーム作成API
 
-### ユーザリスト配信
+```
+/api/rooms
+POST
+```
+
+#### ルーム入室API
+
+```
+/api/rooms/{room_id}/join
+POST
+```
+
+## STOMP（over WebSocket）
+
+<details>
+<summary>Publish</summary>
+
+#### タイマー開始トピック
+
+```
+/app/rooms/{room_id}/timer/start
+```
+
+#### タイマー停止トピック
+
+```
+/app/rooms/{room_id}/timer/start
+```
+
+#### タイマーリセットトピック
+
+```
+/app/rooms/{room_id}/timer/reset
+```
+
+</details>
+
+<details>
+<summary>Subscribe</summary>
+
+#### ユーザリスト配信トピック
 
 ```
 /topic/rooms/{room_id}/users
 ```
+
+</details>
