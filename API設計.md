@@ -63,6 +63,24 @@ POST
 /app/rooms/{room_id}/timer/reset
 ```
 
+#### ポインター操作トピック
+
+```
+/app/rooms/{room_id}/pointer
+
+{
+  alpha: number,
+  beta: number,
+  beta: gamma,
+}
+```
+
+#### ポインター切断トピック
+
+```
+/app/rooms/{room_id}/pointer/disconnect
+```
+
 ### Sub Topics
 
 #### ユーザリスト購読トピック
