@@ -104,10 +104,20 @@ POST
 
 #### ポインター購読トピック
 
+`rotation`は、ポインター切断イベントを配信する場合のみnullになる
+
 ```
 /topic/rooms/{room_id}/pointer
 {
-  user_id: string,
-  ...
+  user: {
+    id: string,
+    name: string,
+  },
+  enabled: boolean, // ポインター表示フラグ（ポインターボタンを離したら、これがfalseになる）
+  rotation: {  // NULLABLなセンサ値
+    alpha: number,
+    beta: number,
+    beta: gamma,
+  }
 }
 ```
