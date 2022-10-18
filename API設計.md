@@ -138,6 +138,7 @@ POST
 
 ```
 /topic/rooms/{room_id}/pointer
+
 {
   user: {
     id: string,
