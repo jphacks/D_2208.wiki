@@ -134,7 +134,7 @@ POST
 
 #### ポインター購読トピック
 
-`rotation`は、ポインター切断イベントを配信する場合のみnullになる
+`rotation`は、ポインター切断イベントを配信する場合のみnullになる。
 
 ```
 /topic/rooms/{room_id}/pointer
