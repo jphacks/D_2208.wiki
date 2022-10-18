@@ -4,7 +4,7 @@
 
 ただし設計段階のものなので、詳細は[Swagger UI](https://smartpointer.abelab.dev/swagger-ui/index.html)を参照してください。
 
-## REST API
+## REST
 
 #### ヘルスチェックAPI
 
