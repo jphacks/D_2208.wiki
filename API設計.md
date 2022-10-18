@@ -59,8 +59,14 @@ READY状態のタイマーを再開する場合もvalueを送信してくださ�
 
 ### Sub Topics
 
-#### ユーザリスト配信トピック
+#### ユーザリスト購読トピック
 
 ```
 /topic/rooms/{room_id}/users
+```
+
+#### タイマー購読トピック
+
+```
+/topic/rooms/{room_id}/timer
 ```
