@@ -75,4 +75,10 @@ POST
 
 ```
 /topic/rooms/{room_id}/timer
+
+{
+  value: number, // 初期値[s]
+  finish_at: date, // 終了予定日時（READY中は当てにならん数値）
+  status: number, // ステータスIDが入る（0: READY、1: RUNNING）
+}
 ```
