@@ -103,7 +103,7 @@ POST
 {
   users: [
     {
-      id: string, // UUID
+      id: string,
       name: string,
     }
   ]
