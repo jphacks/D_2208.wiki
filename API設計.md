@@ -29,19 +29,26 @@ POST
 
 ## STOMP（over WebSocket）
 
-<details>
-<summary>Publish</summary>
+### Pub Topics
 
 #### タイマー開始トピック
 
+READY状態のタイマーを再開する場合もvalueを送信してください。
+
+このときの`value`は初期設定時間ではなく、残り時間になります。
+
 ```
 /app/rooms/{room_id}/timer/start
+
+{
+  "value": number, // タイマー時間を秒単位で指定（例：15分なら900にする）
+}
 ```
 
 #### タイマー停止トピック
 
 ```
-/app/rooms/{room_id}/timer/start
+/app/rooms/{room_id}/timer/stop
 ```
 
 #### タイマーリセットトピック
@@ -50,15 +57,10 @@ POST
 /app/rooms/{room_id}/timer/reset
 ```
 
-</details>
-
-<details>
-<summary>Subscribe</summary>
+### Sub Topics
 
 #### ユーザリスト配信トピック
 
 ```
 /topic/rooms/{room_id}/users
 ```
-
-</details>
