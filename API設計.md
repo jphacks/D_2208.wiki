@@ -33,15 +33,21 @@ POST
 
 #### タイマー開始トピック
 
-READY状態のタイマーを再開する場合もvalueを送信してください。
-
-このときの`value`は初期設定時間ではなく、残り時間になります。
-
 ```
 /app/rooms/{room_id}/timer/start
 
 {
   "value": number, // タイマー時間を秒単位で指定（例：15分なら900にする）
+}
+```
+
+#### タイマー再開トピック
+
+```
+/app/rooms/{room_id}/timer/restart
+
+{
+  "value": number, // 残り時間を秒単位で指定
 }
 ```
 
