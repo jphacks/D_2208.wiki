@@ -1,10 +1,6 @@
-## 概要
+## REST API
 
-本ドキュメントではAPIスキーマを定義しています。
-
-ただし設計段階のものなので、詳細は[Swagger UI](https://smartpointer.abelab.dev/swagger-ui/index.html)を参照してください。
-
-## REST
+詳細は[Swagger UI](https://smartpointer.abelab.dev/swagger-ui/index.html)を参照してください。
 
 #### ヘルスチェックAPI
 
@@ -27,7 +23,9 @@ POST
 POST
 ```
 
-## STOMP（over WebSocket）
+## STOMP API（over WebSocket）
+
+詳細は`asyncapi.yml`を参照してください。
 
 ### Pub Topics
 
