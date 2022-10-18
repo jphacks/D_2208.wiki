@@ -63,10 +63,22 @@ POST
 /app/rooms/{room_id}/timer/reset
 ```
 
+#### スライドを進めるトピック
+
+```
+/app/rooms/{room_id}/slides/next
+```
+
+#### スライドを戻すトピック
+
+```
+/app/rooms/{room_id}/slides/previous
+```
+
 #### ポインター操作トピック
 
 ```
-/app/rooms/{room_id}/pointer
+/app/rooms/{room_id}/pointer/control
 
 {
   alpha: number,
@@ -110,13 +122,13 @@ POST
 }
 ```
 
-#### スライドアクション購読トピック
+#### スライド操作購読トピック
 
 ```
-/topic/rooms/{room_id}/slides/action
+/topic/rooms/{room_id}/slides/control
 
 {
-  action: number // スライドアクションID（0: NEXT、1: PREVIOUS）
+  control: number // スライド操作ID（0: NEXT、1: PREVIOUS）
 }
 ```
 
